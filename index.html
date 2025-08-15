@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pediredla Shyam - Portfolio</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #0f172a;
+            color: #f8fafc;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(90deg, #0ea5e9, #6366f1);
+            padding: 20px;
+            text-align: center;
+            color: white;
+            animation: fadeDown 1s ease;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background: #1e293b;
+            padding: 10px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: #f1f5f9;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #1e293b;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+            animation: fadeUp 1s ease;
+        }
+
+        h2 {
+            color: #38bdf8;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #38bdf8;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        ul li::before {
+            content: "• ";
+            color: #38bdf8;
+        }
+
+        .project {
+            margin-bottom: 20px;
+            padding: 15px;
+            border-left: 3px solid #38bdf8;
+            background: rgba(56, 189, 248, 0.1);
+            border-radius: 5px;
+        }
+
+        .contact a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+            font-size: 0.9rem;
+            background: #0f172a;
+            color: #94a3b8;
+        }
+
+        @keyframes fadeDown {
+            from { transform: translateY(-20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        @keyframes fadeUp {
+            from { transform: translateY(20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 2rem; }
+            nav { flex-wrap: wrap; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Pediredla Shyam</h1>
+        <p>Computer Science Student | Web Developer | Problem Solver</p>
+    </header>
+
+    <nav>
+        <a href="#about">About Me</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Motivated Computer Science student with a passion for web development and a strong foundation in front-end technologies like HTML, CSS, and JavaScript. Skilled in building responsive web applications and integrating RESTful APIs. Proficient in debugging, problem-solving, and creating seamless user experiences using React.js, Node.js, and MongoDB.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills & Interests</h2>
+        <h3>Skills</h3>
+        <ul>
+            <li>Frontend: HTML, CSS, JavaScript, React.js</li>
+            <li>Backend: Node.js, Express.js</li>
+            <li>Databases: SQL, MongoDB</li>
+        </ul>
+        <h3>Interests</h3>
+        <ul>
+            <li>Web Development</li>
+            <li>Cybersecurity & Ethical Hacking</li>
+            <li>Problem Solving (200+ LeetCode problems)</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project">
+            <h3>Comicol</h3>
+            <p>
+                An Ecommerce Website for comic books, toys, costumes, and accessories. Developed with MERN Stack, featuring category browsing, cart, order placement, Stripe payment integration, JWT authentication, and an admin panel.
+            </p>
+            <a href="https://github.com/SpringMan-Sonic/comicol" target="_blank">View Project</a>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:shyamssv999@gmail.com">shyamssv999@gmail.com</a></p>
+        <p>Phone: 7386638449</p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/pediredla-shyam-b70a052a2/" target="_blank">Profile</a></p>
+        <p>GitHub: <a href="https://github.com/SpringMan-Sonic" target="_blank">Profile</a></p>
+        <p>LeetCode: <a href="https://leetcode.com/u/Shyamonly/" target="_blank">Profile</a></p>
+    </section>
+
+    <footer>
+        &copy; 2025 Pediredla Shyam. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
